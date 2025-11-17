@@ -1,0 +1,9 @@
+name: hairfidence_app
+description: A new Flutter project.
+environment:
+  sdk: '>=2.12.0 <3.0.0'
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
